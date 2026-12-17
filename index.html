@@ -5,7 +5,7 @@
 <title>OMASPHERE — Owned by Favour Omasirichi · Model, Fashion Creative & Brand Promoter</title>
 <meta name="claude:search" content="OMASPHERE is the portfolio and booking website owned by Favour Omasirichi (Princess Oma), a Port Harcourt entrepreneur, commercial model, fashion designer and influencer. Gallery, services with dropdown pricing, OMAS ADS advertising agency and booking form. Rose and cocoa theme with dark and light modes.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="OMASPHERE · Commercial model, fashion creative, influencer and founder of OMAS ADS and Nailed by Oma. Book Favour Omasirichi, owner of OMASPHERE, for campaigns, collaborations and nail services.">
+<meta name="description" content="OMASPHERE · Commercial model, fashion creative, influencer and founder of OMAS ADS and Omasphere Beauty Shop. Book Favour Omasirichi, owner of OMASPHERE, for campaigns, collaborations and nail services.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎀%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,800;0,6..96,900;1,6..96,500;1,6..96,700;1,6..96,800;1,6..96,900&family=Abril+Fatface&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -344,6 +344,47 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .vidtxt h3{font:400 clamp(1.7rem,4vw,2.4rem)/1.1 'Abril Fatface','Bodoni Moda',serif;margin:.2rem 0 .8rem}
 .vidtxt p{color:var(--mute);max-width:46ch;margin:0 0 1.2rem}
 @media(max-width:700px){.vidpanel{grid-template-columns:minmax(0,1fr)}.vidframe{max-width:340px;margin:0 auto;width:100%}.vidtxt{text-align:center}.vidtxt p{margin-inline:auto}}
+
+/* Added responsive layouts for Omasphere Beauty Shop and submitted studio work */
+.beauty-shop-intro{display:grid;grid-template-columns:minmax(170px,260px) 1fr;gap:clamp(22px,5vw,58px);align-items:center}
+.beauty-shop-brand{background:#fff;border-radius:22px;padding:14px;display:grid;place-items:center;max-width:260px}
+.beauty-shop-brand img{width:100%;height:auto;object-fit:contain}
+.beauty-offerings{display:flex;flex-wrap:wrap;gap:9px;margin-top:1.35rem}
+.beauty-offerings span{border:1px solid var(--line);border-radius:99px;padding:.5rem .85rem;color:var(--mute);font-size:.84rem}
+.beauty-branch{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center;margin-top:2rem;padding:clamp(20px,4vw,34px);background:var(--card);border:1px solid var(--line);border-radius:22px}
+.beauty-branch h3,.beauty-work h3,.studio-process h3{font-family:'Bodoni Moda',Georgia,serif;font-size:clamp(1.7rem,3vw,2.4rem);margin:.35rem 0 .7rem}
+.beauty-branch p{color:var(--mute);margin:.4rem 0}
+.branch-contact{display:flex;flex-direction:column;gap:9px;color:var(--mute);font-size:.92rem}
+.branch-contact a:not(.btn){color:var(--rose);width:fit-content}
+.branch-contact .btn{width:fit-content;margin-top:.35rem}
+.beauty-work,.beauty-reviews{margin-top:clamp(42px,6vw,72px)}
+.beauty-work-heading{margin-bottom:1.35rem}
+.beauty-work-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.beauty-work-grid figure{margin:0;overflow:hidden;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.beauty-work-grid img{width:100%;height:clamp(190px,24vw,310px);object-fit:cover}
+.beauty-work-grid figcaption{padding:12px 14px;color:var(--mute);font-size:.9rem}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.review-card{padding:clamp(18px,3vw,28px);border:1px solid var(--line);border-radius:18px;background:var(--card);min-height:180px;display:flex;flex-direction:column}
+.review-mark{font:3.2rem/1 Georgia,serif;color:var(--rose)}
+.review-card p{font-size:1.04rem;line-height:1.55;margin:.4rem 0 1.2rem}
+.review-card span{color:var(--mute);font-size:.82rem;margin-top:auto}
+.studio-process{margin-top:2.6rem}
+.studio-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:1.2rem}
+.studio-process-grid img{width:100%;height:clamp(190px,24vw,310px);object-fit:cover;border-radius:14px;background:var(--card)}
+@media(max-width:900px){
+ .beauty-shop-intro{grid-template-columns:150px 1fr;gap:20px}
+ .beauty-work-grid,.studio-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .review-grid{grid-template-columns:1fr}
+ .beauty-branch{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .beauty-shop-intro{grid-template-columns:1fr}
+ .beauty-shop-brand{width:150px}
+ .beauty-work-grid,.studio-process-grid{gap:10px}
+ .beauty-work-grid img,.studio-process-grid img{height:210px}
+ .review-card{min-height:0}
+}
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "OMASPHERE", "founder": {"@type": "Person", "name": "Favour Omasirichi", "alternateName": "Princess Oma", "jobTitle": "Owner, commercial model, fashion designer and brand promoter"}, "email": "modelbookingss@gmail.com", "telephone": "+2347052804520", "address": {"@type": "PostalAddress", "addressLocality": "Port Harcourt", "addressCountry": "NG"}, "sameAs": ["https://instagram.com/_princess_oma", "https://www.threads.net/@_princess_oma", "https://www.facebook.com/omaasirichi", "https://www.tiktok.com/@_omasirichi_"]}</script>
 </head>
@@ -370,7 +411,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 <header><nav class="wrap">
 <a href="#top" class="logo">OMA<span>SPHERE</span><svg class="bloom" aria-hidden="true"><use href="#i-bloom"/></svg></a>
-<div class="links" id="links"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#ads">OMAS ADS</a><a href="#faq">FAQ</a><a href="#studio">Design studio</a><a href="#nails">Nailed by Oma</a><a class="btn" href="#contact" style="padding:.6rem 1.2rem">Book now</a></div>
+<div class="links" id="links"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#ads">OMAS ADS</a><a href="#faq">FAQ</a><a href="#studio">Design studio</a><a href="#nails">Beauty Shop</a><a class="btn" href="#contact" style="padding:.6rem 1.2rem">Book now</a></div>
 <div style="display:flex;gap:.5rem"><button class="icobtn" id="theme" aria-label="Toggle light and dark mode"><svg class="ic moon"><use href="#i-mn"/></svg><svg class="ic sun"><use href="#i-sn"/></svg></button><button class="icobtn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="ic"><use href="#i-mu"/></svg></button></div>
 </nav></header>
 <div class="scrim" id="scrim"></div>
@@ -391,7 +432,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <div class="pic rv"><img src="images/about.jpg" alt="Favour sewing a garment at her Butterfly sewing machine"><img src="images/aboutb.jpg" alt="Black and white portrait of Favour in sunglasses"></div>
 <div class="rv"><p class="eyebrow">The woman behind the brands</p><h2>More than a <em>pretty face</em></h2>
 <p class="lead">Favour doesn't just promote products. She builds businesses, cuts and sews her own designs, directs campaigns and gives brands a face audiences trust. Five ventures, one creative vision.</p>
-<dl class="ven"><div><dt>OMAS ADS</dt><dd>Advertising agency</dd><dd class="y">2022</dd></div><div><dt>OMAREL</dt><dd>Owner &amp; CEO</dd><dd class="y">2021</dd></div><div><dt>Custom Design</dt><dd>Cut, sewn and styled by Favour</dd><dd class="y">Made to order</dd></div><div><dt>Nailed by Oma</dt><dd>Nail studio and beauty shop</dd><dd class="y">Port Harcourt</dd></div><div><dt>Personal Brand</dt><dd>Model and content creator</dd><dd class="y">2022</dd></div></dl></div>
+<dl class="ven"><div><dt>OMAS ADS</dt><dd>Advertising agency</dd><dd class="y">2022</dd></div><div><dt>OMAREL</dt><dd>Owner &amp; CEO</dd><dd class="y">2021</dd></div><div><dt>Custom Design</dt><dd>Cut, sewn and styled by Favour</dd><dd class="y">Made to order</dd></div><div><dt>Omasphere Beauty Shop</dt><dd>Nailed by Oma · Nail services branch</dd><dd class="y">Port Harcourt</dd></div><div><dt>Personal Brand</dt><dd>Model and content creator</dd><dd class="y">2022</dd></div></dl></div>
 </div></section>
 
 <section id="portfolio" style="background:var(--bg2)"><div class="wrap"><div class="rv"><p class="eyebrow">Portfolio</p><h2>Frames that <em>sell</em></h2></div>
@@ -416,10 +457,29 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </div></section>
 
 <section id="studio"><div class="wrap"><div class="rv"><p class="eyebrow">Design studio</p><h2>From sketchbook to finished dress</h2><p class="lead">Every custom piece starts as a pencil figure in a notebook, then gets cut, sewn and styled by Favour herself.</p></div>
-<div class="trio rv"><img src="images/sketch1.jpg" width="864" height="1200" alt="Fashion sketch of two dress designs" loading="lazy"><img src="images/sketch2.jpg" width="1072" height="1200" alt="Fashion sketch with colour pencils" loading="lazy"><img src="images/sketch3.jpg" width="688" height="1200" alt="Hand drawing a fashion figure" loading="lazy"></div></div></section>
-<section id="nails" style="background:var(--bg2)"><div class="wrap"><div class="rv"><p class="eyebrow">Her beauty venture</p><h2><em>Nailed by Oma</em></h2><p class="lead">Nail art, done by hand. A beauty brand built around detailed, creative nail work, growing from home-based services into a physical shop in Port Harcourt.</p><a class="btn ghost" href="#contact" data-pick="Nail Art &amp; Beauty Booking">Enquire about nail services</a></div>
-<div class="beauty rv"><img src="images/nails2.jpg" width="675" height="1200" alt="Long pink nails on a white fur rug" loading="lazy"><img src="images/nails3.jpg" width="675" height="1200" alt="Pink and white nails" loading="lazy"><img src="images/nails4.jpg" width="675" height="1200" alt="Red floral nail art" loading="lazy"><img src="images/nails5.jpg" width="675" height="1200" alt="Pink nail art with gold detail" loading="lazy"></div>
-<div class="shop rv"><img src="images/nailsshop.jpg" width="460" height="576" alt="Favour holding her phone, showing her manicured nails" loading="lazy"><div><b style="color:var(--text);font-size:1.05rem">Nailed by Oma</b><br>New Road by Adageorge, inside D.P.O Street by Road F, Port Harcourt, Rivers State.<br><a href="tel:+2349078103516" style="color:var(--rose)">+234 907 810 3516</a></div></div></div></section>
+</div></section>
+<section id="nails" style="background:var(--bg2)"><div class="wrap">
+<div class="beauty-shop-intro rv">
+  <div class="beauty-shop-brand"><img src="images/omasphere-beauty-logo.png" alt="Omasphere Beauty Shop logo" loading="lazy"></div>
+  <div><p class="eyebrow">The beauty destination</p><h2>OMASPHERE <em>Beauty Shop</em></h2>
+  <p class="lead">Omasphere Beauty Shop brings beauty essentials and personal-care services together in one place. Explore nail care, hair care and styling, lashes, jewellery, makeup and beauty essentials, with options for both in-person appointments and press-on nails.</p>
+  <div class="beauty-offerings"><span>Nail polishing</span><span>Hair care, braiding &amp; wigs</span><span>Styling &amp; revamping</span><span>Cluster lashes</span><span>Jewellery &amp; hair accessories</span><span>Makeup &amp; beauty essentials</span><span>Press-on nails</span></div></div>
+</div>
+<div class="beauty-branch rv"><div><p class="eyebrow">A branch of Omasphere Beauty Shop</p><h3>Nailed by Oma</h3><p>Dedicated nail services and creative nail art under the Omasphere Beauty Shop umbrella.</p></div><div class="branch-contact"><span>New Road by Adageorge, inside D.P.O Street by Road F, Port Harcourt, Rivers State.</span><a href="tel:+2349078103516">+234 907 810 3516</a><a class="btn" href="#contact" data-pick="Nail Art &amp; Beauty Booking">Book nail services</a></div></div>
+<div class="beauty-work rv"><div class="beauty-work-heading"><p class="eyebrow">Inside the beauty shop</p><h3>Beauty work &amp; <em>finishing details</em></h3><p class="lead">A look at the work, products and finishing details across the shop's beauty offerings.</p></div>
+<div class="beauty-work-grid">
+  <figure><img src="images/beauty-nails-01.png" alt="Nail art work and press-on nail designs" loading="lazy"><figcaption>Nail art &amp; press-ons</figcaption></figure>
+  <figure><img src="images/beauty-hair-styling.png" alt="Hair styling and beauty looks" loading="lazy"><figcaption>Hair styling</figcaption></figure>
+  <figure><img src="images/beauty-jewellery.png" alt="Jewellery and accessory pieces" loading="lazy"><figcaption>Jewellery &amp; accessories</figcaption></figure>
+  <figure><img src="images/beauty-nails-02.png" alt="Detailed nail designs and manicure work" loading="lazy"><figcaption>Manicure details</figcaption></figure>
+</div></div>
+<div class="beauty-reviews rv"><div class="beauty-work-heading"><p class="eyebrow">Kind words</p><h3>Client <em>reviews</em></h3><p class="lead">A few messages shared by clients after their beauty appointments.</p></div>
+<div class="review-grid">
+  <article class="review-card"><div class="review-mark">“</div><p>“I love em! It’s my first time, and I’m not disappointed.”</p><span>First-time client</span></article>
+  <article class="review-card"><div class="review-mark">“</div><p>“So much perfect for school. Short and classy.”</p><span>Client feedback</span></article>
+  <article class="review-card"><div class="review-mark">“</div><p>“Yes, I’m happy.”</p><span>Client follow-up</span></article>
+</div></div>
+</div></section>
 
 <section><div class="wrap"><div class="rv"><p class="eyebrow">Collaborations</p><h2>Brands she's <em>worked with</em></h2></div>
 <ul class="brands" style="padding:0"><li><b>Fashion</b></li><li>Mew Mews Official</li><li>@kingx_2026</li><li>@thesaintsol_wears</li><li>@bluedovebrand</li><li>@ivys_crochet_</li><li>@symas_signature</li><li><b>Beauty &amp; wellness</b></li><li>@kachzglamz</li><li>Houseofchique</li><li>@hair_care_vendor_in_ph</li><li><b>Tech &amp; platforms</b></li><li>MELOX</li><li>GHOST CTS-4</li><li>EGX</li><li><b>Studios</b></li><li>@grandeur_cam</li><li>@skymaxphotography</li><li>@night_struck</li><li>@kenmaduekwe</li></ul></div></section>
@@ -430,7 +490,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <details><summary>Does she work with brands and businesses?</summary><p>Yes. Enquiries can cover brand ambassador partnerships, influencer campaigns, product promotion, advertising and broader business collaborations.</p></details>
 <details><summary>Can OMAS ADS manage advertising and promotions?</summary><p>OMAS ADS handles advertising and brand promotion enquiries. Share your campaign objective, platforms, target audience and timeline so the scope can be discussed.</p></details>
 <details><summary>Can Favour provide creative direction and fashion styling?</summary><p>Yes. Her portfolio includes fashion styling, creative direction and custom garment work. Use the Fashion &amp; Creative Collaboration enquiry type.</p></details>
-<details><summary>Does Nailed by Oma accept nail-service enquiries?</summary><p>Yes. Select Nail Art &amp; Beauty Booking and describe the service you are interested in. The Nailed by Oma section includes its shop details.</p></details>
+<details><summary>Does Omasphere Beauty Shop accept nail-service enquiries?</summary><p>Yes. Select Nail Art &amp; Beauty Booking and describe the service you are interested in. Nailed by Oma is the dedicated nail-services branch of Omasphere Beauty Shop.</p></details>
 <details><summary>Does she accept international collaborations?</summary><p>Send the project details, location, timeline and budget through the enquiry form. Availability and arrangements can then be discussed directly.</p></details>
 <details><summary>How much do her services cost?</summary><p>Rates depend on the service, deliverables, campaign scope and timing. Pick your currency and range. Naira ranges match the dollar ranges at an estimated ₦1,500 per $1 and start from ₦10,000, or choose open to negotiation. A quotation can be discussed after reviewing your brief.</p></details>
 <details><summary>How do I request a media kit or audience information?</summary><p>Select Brand Ambassador &amp; Influencer Partnerships or Business Partnerships &amp; General Enquiries and request the current media kit and verified audience statistics.</p></details>
@@ -455,7 +515,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <script>
 const EMAIL="modelbookingss@gmail.com";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const P=["jumpsuit", "gown1", "bw1", "nails2", "sketch1", "redbow", "squat", "boots", "bw6", "about", "afro", "gown2", "street", "nails4", "bw2", "redmini", "crouch", "edred", "bw3", "sketch2", "blazer", "edglasses", "nails3", "bw4", "sketch3", "nails5", "bw5", "bowhead", "blackset", "redbus", "orangeset", "studioflower", "butterfly", "edbutterfly", "edgold", "redshoes", "hoodie", "artist", "lollipop", "gate", "kanadian", "redfan", "tss", "mirror", "sofa", "bts", "sunhat", "ad5", "ad6", "ad7", "ad1", "ad2", "ad3", "ad4", "svcbrand", "nailsad"].map(n=>[n,{"jumpsuit": "model", "boots": "model", "street": "model", "crouch": "model", "blazer": "model", "afro": "model", "squat": "model", "blackset": "model", "orangeset": "model", "hoodie": "model", "gate": "model", "kanadian": "model", "tss": "model", "gown1": "editorial", "gown2": "editorial", "edred": "editorial", "edbutterfly": "editorial", "edgold": "editorial", "studioflower": "studio", "edglasses": "editorial", "redbow": "editorial", "bowhead": "editorial", "redbus": "editorial", "redshoes": "editorial", "lollipop": "editorial", "redfan": "editorial", "bw1": "studio", "bw2": "studio", "bw3": "studio", "bw4": "studio", "bw5": "studio", "bw6": "studio", "butterfly": "studio", "sketch1": "design", "sketch2": "design", "sketch3": "design", "about": "design", "redmini": "design", "artist": "design", "nails2": "nails", "nails3": "nails", "nails4": "nails", "nails5": "nails", "mirror": "editorial", "sofa": "editorial", "bts": "studio", "sunhat": "model", "ad5": "ads", "ad6": "ads", "ad7": "ads", "ad1": "ads", "ad2": "ads", "ad3": "ads", "ad4": "ads", "svcbrand": "ads", "nailsad": "ads"}[n]]),S={"jumpsuit": [900, 1200], "gown1": [900, 1200], "bw1": [720, 858], "nails2": [675, 1200], "sketch1": [864, 1200], "redbow": [718, 957], "squat": [718, 957], "boots": [900, 1200], "bw6": [715, 852], "about": [906, 1215], "afro": [1200, 1200], "gown2": [900, 1200], "street": [900, 1200], "nails4": [675, 1200], "bw2": [720, 858], "redmini": [900, 1200], "crouch": [900, 1200], "edred": [715, 880], "bw3": [720, 858], "sketch2": [1072, 1200], "blazer": [900, 1200], "edglasses": [715, 858], "nails3": [675, 1200], "bw4": [720, 858], "sketch3": [688, 1200], "nails5": [675, 1200], "bw5": [720, 858], "bowhead": [718, 957], "blackset": [718, 957], "redbus": [718, 897], "orangeset": [718, 537], "butterfly": [684, 865], "edbutterfly": [1000, 1250], "edgold": [1000, 1333], "studioflower": [715, 870], "redshoes": [718, 897], "hoodie": [718, 957], "artist": [718, 573], "lollipop": [718, 897], "gate": [718, 957], "kanadian": [718, 957], "redfan": [718, 957], "tss": [718, 957], "mirror": [718, 957], "sofa": [718, 987], "bts": [718, 1205], "sunhat": [718, 957], "ad5": [720, 576], "ad6": [720, 576], "ad7": [720, 900], "ad1": [718, 897], "ad2": [718, 573], "ad3": [718, 897], "ad4": [718, 897], "svcbrand": [1600, 1598], "nailsad": [718, 957]},C={model:"Modeling",editorial:"Editorial",studio:"Studio black &amp; white",design:"Tailoring &amp; design",nails:"Nail art",ads:"Ads · OMAS ADS"};
+const P=["orangeset", "hoodie", "gate", "afro", "jumpsuit", "gown1", "bw1", "nails2", "sketch1", "redbow", "squat", "boots", "bw6", "gown2", "street", "nails4", "bw2", "redmini", "crouch", "edred", "bw3", "sketch2", "edglasses", "nails3", "bw4", "sketch3", "nails5", "bw5", "bowhead", "blackset", "redbus", "studioflower", "butterfly", "edbutterfly", "edgold", "redshoes", "lollipop", "kanadian", "redfan", "tss", "mirror", "sofa", "bts", "sunhat", "ad5", "ad6", "ad7", "ad1", "ad2", "ad3", "ad4", "svcbrand", "nailsad", "tailoring-01", "tailoring-02", "tailoring-03", "tailoring-04", "tailoring-05", "tailoring-06", "tailoring-07", "tailoring-08", "tailoring-09", "tailoring-10", "studio-process-01", "studio-process-02", "studio-process-04", "studio-process-05"].map(n=>[n,{"jumpsuit": "model", "boots": "model", "street": "model", "crouch": "model", "blazer": "model", "afro": "model", "squat": "model", "blackset": "model", "orangeset": "model", "hoodie": "model", "gate": "model", "kanadian": "model", "tss": "model", "gown1": "editorial", "gown2": "editorial", "edred": "editorial", "edbutterfly": "editorial", "edgold": "editorial", "studioflower": "studio", "edglasses": "editorial", "redbow": "editorial", "bowhead": "editorial", "redbus": "editorial", "redshoes": "editorial", "lollipop": "editorial", "redfan": "editorial", "bw1": "studio", "bw2": "studio", "bw3": "studio", "bw4": "studio", "bw5": "studio", "bw6": "studio", "butterfly": "studio", "sketch1": "design", "sketch2": "design", "sketch3": "design", "redmini": "model",  "nails2": "nails", "nails3": "nails", "nails4": "nails", "nails5": "nails", "mirror": "editorial", "sofa": "editorial", "bts": "studio", "sunhat": "model", "ad5": "ads", "ad6": "ads", "ad7": "ads", "ad1": "ads", "ad2": "ads", "ad3": "ads", "ad4": "ads", "svcbrand": "ads", "nailsad": "ads","tailoring-01":"studio","tailoring-02":"studio","tailoring-03":"studio","tailoring-04":"studio","tailoring-05":"studio","tailoring-06":"studio","tailoring-07":"studio","tailoring-08":"studio","tailoring-09":"studio","tailoring-10":"studio","studio-process-01":"design","studio-process-02":"design","studio-process-04":"design","studio-process-05":"design",}[n]]),S={"jumpsuit": [900, 1200], "gown1": [900, 1200], "bw1": [720, 858], "nails2": [675, 1200], "sketch1": [864, 1200], "redbow": [718, 957], "squat": [718, 957], "boots": [900, 1200], "bw6": [715, 852], "about": [906, 1215], "afro": [1200, 1200], "gown2": [900, 1200], "street": [900, 1200], "nails4": [675, 1200], "bw2": [720, 858], "redmini": [900, 1200], "crouch": [900, 1200], "edred": [715, 880], "bw3": [720, 858], "sketch2": [1072, 1200], "blazer": [900, 1200], "edglasses": [715, 858], "nails3": [675, 1200], "bw4": [720, 858], "sketch3": [688, 1200], "nails5": [675, 1200], "bw5": [720, 858], "bowhead": [718, 957], "blackset": [718, 957], "redbus": [718, 897], "orangeset": [718, 537], "butterfly": [684, 865], "edbutterfly": [1000, 1250], "edgold": [1000, 1333], "studioflower": [715, 870], "redshoes": [718, 897], "hoodie": [718, 957], "lollipop": [718, 897], "gate": [718, 957], "kanadian": [718, 957], "redfan": [718, 957], "tss": [718, 957], "mirror": [718, 957], "sofa": [718, 987], "bts": [718, 1205], "sunhat": [718, 957], "ad5": [720, 576], "ad6": [720, 576], "ad7": [720, 900], "ad1": [718, 897], "ad2": [718, 573], "ad3": [718, 897], "ad4": [718, 897], "svcbrand": [1600, 1598], "nailsad": [718, 957],"tailoring-01":[715,1137],"tailoring-02":[715,1137],"tailoring-03":[715,1137],"tailoring-04":[715,1137],"tailoring-05":[720,1144],"tailoring-06":[715,1137],"tailoring-07":[715,1137],"tailoring-08":[715,1137],"tailoring-09":[1179,1428],"tailoring-10":[715,1137],"studio-process-01": [715, 880],"studio-process-02": [900, 880],"studio-process-04": [715, 880],"studio-process-05": [715, 880]},C={model:"Modeling",editorial:"Editorial",studio:"Studio black &amp; white",design:"Tailoring &amp; design",nails:"Nail art",ads:"Ads · OMAS ADS"};
 $("#grid").innerHTML=P.map(([n,c])=>`<figure data-c="${c}"><img src="images/${n}.jpg" width="${S[n][0]}" height="${S[n][1]}" alt="${C[c]}" loading="lazy"><figcaption>${C[c]}</figcaption></figure>`).join("");
 let cur=[],ix=0;const lb=$("#lb"),li=lb.querySelector("img");
 function open(i){ix=(i+cur.length)%cur.length;li.src=cur[ix].querySelector("img").src;lb.classList.add("on")}
