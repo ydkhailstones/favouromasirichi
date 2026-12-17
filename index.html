@@ -2,14 +2,14 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<title>Favour Omasirichi — Model, Fashion Creative & Brand Promoter</title>
-<meta name="claude:search" content="Portfolio and booking website for Favour Omasirichi (Princess Oma), a Port Harcourt entrepreneur, commercial model, fashion designer and influencer. Gallery, services with dropdown pricing, OMAS ADS advertising agency and booking form. Rose and cocoa theme with dark and light modes.">
+<title>OMASPHERE — Owned by Favour Omasirichi · Model, Fashion Creative & Brand Promoter</title>
+<meta name="claude:search" content="OMASPHERE is the portfolio and booking website owned by Favour Omasirichi (Princess Oma), a Port Harcourt entrepreneur, commercial model, fashion designer and influencer. Gallery, services with dropdown pricing, OMAS ADS advertising agency and booking form. Rose and cocoa theme with dark and light modes.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Commercial model, fashion creative, influencer and founder of OMAS ADS and Nailed by Oma. Book Favour Omasirichi for campaigns, collaborations and nail services.">
+<meta name="description" content="OMASPHERE · Commercial model, fashion creative, influencer and founder of OMAS ADS and Nailed by Oma. Book Favour Omasirichi, owner of OMASPHERE, for campaigns, collaborations and nail services.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎀%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,800;0,6..96,900;1,6..96,500;1,6..96,700;1,6..96,800;1,6..96,900&family=Abril+Fatface&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#160b0f;--bg2:#20111a;--card:#2a1721;--text:#f8ebe3;--mute:#cdb3ae;--rose:#f2a7b6;--gold:#e7c08f;--line:rgba(248,235,227,.14);--btn:#c8203d;--btnt:#fff;color-scheme:dark;box-sizing:border-box}
+:root{--bg:#160b0f;--bg2:#20111a;--card:#2a1721;--text:#f8ebe3;--mute:#cdb3ae;--rose:#f2a7b6;--gold:#e7c08f;--line:rgba(248,235,227,.14);--btn:#c8203d;--btnt:#fff;--wa:#f5b6c6;--wa2:#e98aa6;--wat:#2b1018;color-scheme:dark;box-sizing:border-box}
 :root[data-theme=light]{--bg:#fbeee9;--bg2:#f6dfdb;--card:#fff6f2;--text:#3a1a22;--mute:#7d5a5e;--rose:#b8445f;--gold:#a8743a;--line:rgba(58,26,34,.16);--btn:#2a1017;--btnt:#fbeee9;color-scheme:light}
 *,*::before,*::after{box-sizing:border-box}html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Hanken Grotesk,system-ui,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);transition:background .4s,color .4s;overflow-x:hidden}
@@ -197,8 +197,155 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   }
 }
 
+/* Tighter mobile spacing */
+@media (max-width: 900px) {
+  section { padding: 52px 0; }
+  .hero { min-height: auto; padding: 88px 0 40px; }
+  .hgrid { gap: 1.4rem; }
+  .about { gap: 1.8rem; }
+  .svc, .ads, .cgrid { gap: 1.6rem; }
+  .svc { margin-top: 1.2rem; }
+}
+@media (max-width: 560px) {
+  section { padding: 38px 0; }
+  .hero { padding: 80px 0 28px; }
+  .hgrid { gap: 1rem; }
+  h1 { font-size: clamp(2.6rem, 13vw, 3.6rem); line-height: 1; }
+  h2 { margin: .25rem 0 .6rem; font-size: clamp(1.9rem, 8.5vw, 2.5rem); }
+  .tag { margin: .7rem 0; }
+  .lead { margin: 0 0 .9rem; }
+  .eyebrow { line-height: 1.4; }
+  .cta { gap: .6rem; }
+  .btn { padding: .75rem 1.3rem; }
+  .stats { margin: 1.3rem 0 0; padding: 1rem 0 0; gap: .8rem 1.6rem; }
+  .handles { margin-top: .9rem; }
+  .hero .frame figcaption { margin-top: .5rem; }
+  .about .pic { margin-bottom: 1.6rem; max-width: 340px; }
+  .about .pic img+img { bottom: -6%; }
+  .ven { margin-top: 1rem; }
+  .ven div { padding: .7rem 0; }
+  .tabs { margin: 1rem 0; }
+  .trio, .beauty { margin-top: 1.2rem; }
+  .shop { margin-top: 1rem; }
+  .brands { margin-top: 1rem; }
+  details { padding: 0 1.1rem; }
+  summary { padding: .9rem 0; }
+  .socials { margin: 1rem 0; }
+  form { gap: .8rem; }
+  footer { padding: 1.4rem 0 2rem; }
+  #ads .rv br { display: none; }
+  #ads .code { margin: 1rem 0; }
+}
+
+/* WhatsApp + gallery empty state */
+.wa{background:var(--wa);border-color:var(--wa);color:var(--wat)}.wa:hover{box-shadow:0 10px 30px -10px var(--wa2)}
+.handles a.wapill{background:var(--wa);border-color:var(--wa);color:var(--wat);font-weight:500}.handles a.wapill:hover{color:var(--wat);border-color:var(--wa2);box-shadow:0 8px 24px -10px var(--wa2)}
+.wacard{display:flex;align-items:center;gap:1rem;margin:1.4rem 0 0;padding:1rem 1.2rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--wa2);border-radius:10px;transition:.25s}
+.wacard:hover{transform:translateY(-2px);box-shadow:0 14px 34px -16px var(--wa2);border-color:var(--wa2)}
+.waico{flex:none;width:54px;height:54px;border-radius:50%;background:var(--wa);color:var(--wat);display:grid;place-items:center}.waico .ic{width:28px;height:28px}
+.watxt{display:grid;line-height:1.2;min-width:0}.watxt small{color:var(--mute);font-size:.82rem;letter-spacing:.04em;margin-bottom:.25rem}.watxt b{font:600 clamp(1.35rem,4.6vw,2rem) 'Bodoni Moda',serif;white-space:nowrap;letter-spacing:.01em}
+.waarr{margin-left:auto;color:var(--wa2);font-size:1.5rem;transition:.25s}.wacard:hover .waarr{transform:translateX(4px)}
+.fab{position:fixed;z-index:60;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.2rem;border-radius:99px;background:var(--wa);color:var(--wat);font-weight:500;font-size:.92rem;box-shadow:0 12px 30px -8px rgba(0,0,0,.55);transition:.25s}
+.fab:hover{transform:translateY(-3px);background:var(--wa2)}.fab .ic{width:1.5em;height:1.5em}
+.fwa{display:inline-block;font:600 1.15rem 'Bodoni Moda',serif;color:var(--text);padding-bottom:2px}
+#portfolio .grid .empty{grid-column:1/-1;margin:1rem 0;padding:2.5rem 1rem;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:10px}
+.hgrid>*,.about>*,.cgrid>*{min-width:0}
+@media(max-width:900px){.hgrid,.about,.ads,.cgrid{grid-template-columns:minmax(0,1fr)}.hgrid .frame{order:-1}}
+@media(max-width:560px){h1{font-size:clamp(2.3rem,11.5vw,3.3rem)}.fab{width:56px;height:56px;padding:0;justify-content:center}.fab span{display:none}.fab .ic{width:28px;height:28px}.wacard{padding:.9rem 1rem;gap:.8rem}.waico{width:46px;height:46px}.waico .ic{width:24px;height:24px}.handles a{font-size:.84rem;padding:.45rem .9rem}.cta .btn{flex:1 1 100%}form .cta .btn{flex:1 1 100%;justify-content:center}footer{padding-bottom:5rem}}
+
+#portfolio .grid figure img{object-fit:cover!important;object-position:center 25%!important}
+/* Nailed by Oma shop card: compact, no stretched image */
+#nails .shop{display:flex!important;flex-direction:row!important;align-items:center!important;gap:1.2rem;margin-top:1.4rem}
+#nails .shop img{width:clamp(120px,34%,280px)!important;max-width:none!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover!important;object-position:center 60%;background:var(--card);flex:none}
+#nails .shop>div{flex:1;min-width:0;padding:1rem 1.2rem 1rem 0}
+@media(max-width:560px){#nails .shop{gap:.9rem;margin-top:1rem}#nails .shop img{width:36%!important}#nails .shop>div{padding:.7rem .8rem .7rem 0;font-size:.86rem;line-height:1.5}#nails .shop>div b{font-size:1rem!important}}
+
+/* Bolder girly logo with hanging bloom */
+.logo{position:relative;display:inline-flex;align-items:center;padding-right:30px;font:800 1.65rem/1 'Bodoni Moda',serif;letter-spacing:.005em;text-shadow:0 2px 14px rgba(242,167,182,.28)}
+.logo span{font-style:italic;font-weight:900;color:var(--rose)}
+.bloom{position:absolute;right:-3px;top:-10px;width:30px;height:44px;transform-origin:50% 0;animation:sway 4.2s ease-in-out infinite;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25));pointer-events:none;overflow:visible}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.bloom{animation:none}}
+.hero h1{position:relative;display:inline-block;padding-right:.62em;font-weight:800;text-shadow:0 4px 28px rgba(242,167,182,.22)}
+.hero h1 em{color:var(--rose)!important;font-weight:900}
+.hero h1 .bloom{width:.62em;height:.9em;right:0;top:-.22em}
+/* Services: sticky picture on laptop, picture inside each panel on phone */
+.svc-in{display:none}
+@media(min-width:901px){
+ .svc{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)!important;gap:clamp(2rem,4vw,3.5rem)!important;align-items:start!important}
+ .svc figure{position:sticky!important;top:96px!important;width:100%!important;max-width:none!important;margin:0!important}
+ .svc figure img{width:100%!important;max-height:none!important;height:auto!important;aspect-ratio:4/5!important;object-fit:cover!important;object-position:center 22%!important;border-radius:14px!important;max-height:calc(100vh - 130px)!important;background:var(--card)!important}
+}
+@media(max-width:900px){
+ .svc{grid-template-columns:minmax(0,1fr)!important}
+ .svc figure{display:none!important}
+ .svc-in{display:block;width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:center 22%;border-radius:12px;margin:.1rem 0 1rem;background:var(--card);animation:fadein .45s ease}
+ .acc details{scroll-margin-top:84px}
+}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+/* OMAS ADS pictures */
+#ads .flyers img{object-fit:cover!important;object-position:center 40%;aspect-ratio:4/5!important}
+#ads .flyers img:first-child{grid-column:1/-1;aspect-ratio:4/3!important;object-position:center 45%}
+@media(max-width:560px){.logo{font-size:1.45rem;padding-right:26px}.bloom{width:26px;height:38px}}
+
+/* Fonts: OMASPHERE wordmark, FAQ readability, 3D blinking banner */
+.logo,.logo span,.hero h1,.hero h1 em{font-family:'Abril Fatface','Bodoni Moda',serif!important;font-weight:400!important;font-style:normal!important;letter-spacing:.03em!important}
+.logo{font-size:1.5rem!important}
+.hero h1{font-size:clamp(3rem,7.4vw,6rem)!important;line-height:1!important}
+.hero h1 em{color:var(--rose)!important}
+@media(max-width:560px){.logo{font-size:1.28rem!important;padding-right:26px}.hero h1{font-size:clamp(2.1rem,10vw,3rem)!important}}
+#faq details{padding:0 1.3rem}
+#faq details summary{font:600 1.08rem/1.5 'Hanken Grotesk',system-ui,sans-serif!important;letter-spacing:.005em;padding:1.15rem 0}
+#faq details p{font:400 1.02rem/1.75 'Hanken Grotesk',system-ui,sans-serif!important;color:var(--text)!important;opacity:.88;max-width:62ch}
+@media(max-width:560px){#faq details summary{font-size:1.05rem}#faq details p{font-size:1.04rem;line-height:1.7}}
+.blink3d{font:400 clamp(2.1rem,9vw,3.3rem)/1.05 'Abril Fatface','Bodoni Moda',serif;text-align:center;letter-spacing:.07em;margin:.1rem 0 1.3rem;padding:.2rem 0 .8rem;user-select:none;animation:b3d 5s step-end infinite;border-bottom:1px solid var(--line)}
+@keyframes b3d{
+0%{color:#b46bff;text-shadow:-1px -1px 0 #e9d5ff,1px 1px 0 #8b2fe0,2px 2px 0 #8b2fe0,3px 3px 0 #6d1fb8,4px 4px 0 #6d1fb8,5px 5px 0 #52158f,6px 6px 0 #52158f,8px 10px 14px rgba(0,0,0,.55)}
+20%{color:#ff3347;text-shadow:-1px -1px 0 #ffc2c8,1px 1px 0 #d3162a,2px 2px 0 #d3162a,3px 3px 0 #a60f1f,4px 4px 0 #a60f1f,5px 5px 0 #7a0a16,6px 6px 0 #7a0a16,8px 10px 14px rgba(0,0,0,.55)}
+40%{color:#ff9a1f;text-shadow:-1px -1px 0 #ffe0b3,1px 1px 0 #d97706,2px 2px 0 #d97706,3px 3px 0 #b45f04,4px 4px 0 #b45f04,5px 5px 0 #8a4703,6px 6px 0 #8a4703,8px 10px 14px rgba(0,0,0,.55)}
+60%{color:#2fd35f;text-shadow:-1px -1px 0 #c9f7d6,1px 1px 0 #1a9a44,2px 2px 0 #1a9a44,3px 3px 0 #137534,4px 4px 0 #137534,5px 5px 0 #0d5626,6px 6px 0 #0d5626,8px 10px 14px rgba(0,0,0,.55)}
+80%{color:#3b8bff;text-shadow:-1px -1px 0 #c7defe,1px 1px 0 #1f63d8,2px 2px 0 #1f63d8,3px 3px 0 #184ca8,4px 4px 0 #184ca8,5px 5px 0 #10367a,6px 6px 0 #10367a,8px 10px 14px rgba(0,0,0,.55)}
+100%{color:#b46bff;text-shadow:-1px -1px 0 #e9d5ff,1px 1px 0 #8b2fe0,2px 2px 0 #8b2fe0,3px 3px 0 #6d1fb8,4px 4px 0 #6d1fb8,5px 5px 0 #52158f,6px 6px 0 #52158f,8px 10px 14px rgba(0,0,0,.55)}
+}
+@media(prefers-reduced-motion:reduce){.blink3d{animation:none;color:#b46bff;text-shadow:-1px -1px 0 #e9d5ff,1px 1px 0 #8b2fe0,2px 2px 0 #8b2fe0,3px 3px 0 #6d1fb8,4px 4px 0 #6d1fb8,5px 5px 0 #52158f,6px 6px 0 #52158f,8px 10px 14px rgba(0,0,0,.55)}}
+/* OMAS ADS grid: pink and plain background pictures, 2x2 */
+#ads .flyers img,#ads .flyers img:first-child{grid-column:auto!important;aspect-ratio:1/1!important;object-fit:cover!important}
+#ads .flyers img:nth-child(1){object-position:center 68%}
+#ads .flyers img:nth-child(2){object-position:center 40%}
+#ads .flyers img:nth-child(3){object-position:center 55%}
+#ads .flyers img:nth-child(4){object-position:center 60%}
+
+/* ===== Mobile menu: compact floating card instead of a full-width sheet ===== */
+.scrim{display:none}
+@media(max-width:900px){
+ header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:none!important}
+ header::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+ .links{position:fixed!important;inset:auto!important;top:calc(env(safe-area-inset-top,0px) + 76px)!important;right:12px!important;width:min(300px,calc(100vw - 24px));max-height:calc(100svh - 110px);overflow:auto;display:grid!important;grid-template-columns:1fr 1fr;gap:8px;padding:12px!important;border:1px solid var(--line);border-radius:18px;background:var(--bg)!important;box-shadow:0 24px 60px -16px rgba(0,0,0,.55);z-index:60!important;transform:translateY(-8px) scale(.97)!important;transform-origin:top right;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility .2s!important}
+ .links.open{transform:none!important;opacity:1;visibility:visible;pointer-events:auto}
+ .links a{padding:.7rem .4rem;border:1px solid var(--line);border-radius:12px;text-align:center;font-size:.9rem;display:block}
+ .links a.btn{grid-column:1/-1;justify-content:center;padding:.8rem;color:var(--btnt);border-color:var(--btn)}
+ .scrim{display:block;position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+ body.menu-open .scrim{opacity:1;visibility:visible}
+}
+
+/* ===== Booking form: blinking 3D OMASPHERE now closes the form ===== */
+.blink3d{border-bottom:0!important;border-top:1px solid var(--line);margin:1.5rem 0 .2rem!important;padding:1.2rem 0 .4rem!important}
+
+/* ===== Portfolio: Ads + Video panels ===== */
+#grid figure[data-c=ads] img{object-position:center 30%!important}
+.vidpanel{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;margin-top:.4rem}
+.vidpanel[hidden],#grid[hidden]{display:none!important}
+.vidframe{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16;max-height:78svh;box-shadow:0 24px 60px -24px rgba(0,0,0,.6);border:1px solid var(--line)}
+.vidframe video{width:100%;height:100%;object-fit:cover;display:block}
+.vidframe .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 55%,rgba(0,0,0,.45));border:0;cursor:pointer;color:#fff;transition:opacity .25s}
+.vidframe .play span{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.vidframe .play svg{width:30px;height:30px;fill:currentColor;stroke:none;margin-left:4px}
+.vidframe.playing .play{opacity:0;pointer-events:none}
+.vidtxt h3{font:400 clamp(1.7rem,4vw,2.4rem)/1.1 'Abril Fatface','Bodoni Moda',serif;margin:.2rem 0 .8rem}
+.vidtxt p{color:var(--mute);max-width:46ch;margin:0 0 1.2rem}
+@media(max-width:700px){.vidpanel{grid-template-columns:minmax(0,1fr)}.vidframe{max-width:340px;margin:0 auto;width:100%}.vidtxt{text-align:center}.vidtxt p{margin-inline:auto}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Favour Omasirichi", "alternateName": "Princess Oma", "jobTitle": "Commercial model, fashion designer and brand promoter", "email": "modelbookingss@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Port Harcourt", "addressCountry": "NG"}, "sameAs": ["https://instagram.com/_princess_oma", "https://www.threads.net/@_princess_oma", "https://www.facebook.com/omaasirichi", "https://www.tiktok.com/@_omasirichi_"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "OMASPHERE", "founder": {"@type": "Person", "name": "Favour Omasirichi", "alternateName": "Princess Oma", "jobTitle": "Owner, commercial model, fashion designer and brand promoter"}, "email": "modelbookingss@gmail.com", "telephone": "+2347052804520", "address": {"@type": "PostalAddress", "addressLocality": "Port Harcourt", "addressCountry": "NG"}, "sameAs": ["https://instagram.com/_princess_oma", "https://www.threads.net/@_princess_oma", "https://www.facebook.com/omaasirichi", "https://www.tiktok.com/@_omasirichi_"]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -215,59 +362,64 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.200 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
 <symbol id="i-mn" viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 1 1 9.500 4a6.500 6.500 0 0 0 10.500 10.500z"/></symbol>
 <symbol id="i-sn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500 19 19M5 19l1.500-1.500M17.500 6.500 19 5"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M9.2 8.6c-.4.8-.1 1.9.7 3.1 1 1.500 2.300 2.400 3.400 2.800.9.300 1.500-.1 1.800-.8l-1.600-1-.7.600c-.8-.4-1.600-1.100-2-2l.6-.7-1-1.600z"/></symbol>
+<symbol id="i-bloom" viewBox="0 0 34 50"><path d="M17 0C17 8 19 13 17 21" fill="none" stroke="#d65a7e" stroke-width="1.7" stroke-linecap="round"/><path d="M17.600 8C23 4.500 27 6.500 28 11C22.500 12.500 19 11.500 17.600 8z" fill="#e7c08f"/><g transform="translate(17 35)" stroke="#df6f90" stroke-width=".9"><ellipse cx="0" cy="-8.500" rx="5.600" ry="7.600" fill="#f8bccb"/><ellipse cx="0" cy="-8.500" rx="5.600" ry="7.600" fill="#f8bccb" transform="rotate(72)"/><ellipse cx="0" cy="-8.500" rx="5.600" ry="7.600" fill="#f8bccb" transform="rotate(144)"/><ellipse cx="0" cy="-8.500" rx="5.600" ry="7.600" fill="#f8bccb" transform="rotate(216)"/><ellipse cx="0" cy="-8.500" rx="5.600" ry="7.600" fill="#f8bccb" transform="rotate(288)"/><circle r="3.700" fill="#e7c08f" stroke="#c99a5c"/><circle r="1.100" cx="-1" cy="-.8" fill="#fff6e4" stroke="none"/></g></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
 <symbol id="i-mu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
 </defs></svg>
 
 <header><nav class="wrap">
-<a href="#top" class="logo">Favour <span>Oma</span></a>
+<a href="#top" class="logo">OMA<span>SPHERE</span><svg class="bloom" aria-hidden="true"><use href="#i-bloom"/></svg></a>
 <div class="links" id="links"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#ads">OMAS ADS</a><a href="#faq">FAQ</a><a href="#studio">Design studio</a><a href="#nails">Nailed by Oma</a><a class="btn" href="#contact" style="padding:.6rem 1.2rem">Book now</a></div>
-<div style="display:flex;gap:.5rem"><button class="icobtn" id="theme" aria-label="Toggle light and dark mode"><svg class="ic moon"><use href="#i-mn"/></svg><svg class="ic sun"><use href="#i-sn"/></svg></button><button class="icobtn" id="menu" aria-label="Menu"><svg class="ic"><use href="#i-mu"/></svg></button></div>
+<div style="display:flex;gap:.5rem"><button class="icobtn" id="theme" aria-label="Toggle light and dark mode"><svg class="ic moon"><use href="#i-mn"/></svg><svg class="ic sun"><use href="#i-sn"/></svg></button><button class="icobtn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="ic"><use href="#i-mu"/></svg></button></div>
 </nav></header>
+<div class="scrim" id="scrim"></div>
 
 <main id="top">
 <section class="hero"><div class="wrap hgrid">
-<div class="rv"><p class="eyebrow">Commercial model · Fashion designer · Founder of OMAS ADS</p>
-<h1>Favour<br><em>Omasirichi</em></h1>
+<div class="rv"><p class="eyebrow">Owned by Favour Omasirichi · Commercial model · Fashion designer · Founder of OMAS ADS</p>
+<h1>OMA<em>SPHERE</em><svg class="bloom" aria-hidden="true"><use href="#i-bloom"/></svg></h1>
 <p class="tag">Beyond the frame. Building brands. Creating influence.</p>
 <p class="lead">Entrepreneur, commercial model, fashion creative and brand promoter, connecting businesses with audiences through creativity, influence and strategic storytelling.</p>
 <div class="cta"><a class="btn" href="#contact"><svg class="ic"><use href="#i-cam"/></svg>Book a shoot</a><a class="btn ghost" href="#portfolio">View portfolio</a></div>
 <ul class="stats"><li><b>52.7K</b>Instagram followers</li><li><b>5</b>Businesses founded</li><li><b>Port Harcourt</b>Available worldwide</li></ul>
-<div class="handles"><a href="https://instagram.com/_princess_oma" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg>Instagram @_princess_oma</a><a href="https://www.threads.net/@_princess_oma" target="_blank" rel="noopener"><svg class="ic"><use href="#i-th"/></svg>Threads @_princess_oma</a></div></div>
-<figure class="frame rv"><img src="images/hero.jpg" width="900" height="1200" alt="Favour Omasirichi wearing glasses in a close-up portrait"><figcaption>Photographed in Port Harcourt, Nigeria</figcaption></figure>
+<div class="handles"><a class="wapill" href="https://wa.me/2347052804520" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp +234 705 280 4520</a><a href="https://instagram.com/_princess_oma" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg>Instagram @_princess_oma</a><a href="https://www.threads.net/@_princess_oma" target="_blank" rel="noopener"><svg class="ic"><use href="#i-th"/></svg>Threads @_princess_oma</a></div></div>
+<figure class="frame rv"><img src="images/heroafro.jpg" width="715" height="874" alt="Favour Omasirichi in a close-up afro portrait with her hands raised"><figcaption>Photographed in Port Harcourt, Nigeria</figcaption></figure>
 </div></section>
 
 <section id="about"><div class="wrap about">
-<div class="pic rv"><img src="images/about.jpg" alt="Favour sewing a garment at her machine in a cute bunny hat"><img src="images/glasses.jpg" alt=""></div>
+<div class="pic rv"><img src="images/about.jpg" alt="Favour sewing a garment at her Butterfly sewing machine"><img src="images/aboutb.jpg" alt="Black and white portrait of Favour in sunglasses"></div>
 <div class="rv"><p class="eyebrow">The woman behind the brands</p><h2>More than a <em>pretty face</em></h2>
 <p class="lead">Favour doesn't just promote products. She builds businesses, cuts and sews her own designs, directs campaigns and gives brands a face audiences trust. Five ventures, one creative vision.</p>
-<dl class="ven"><div><dt>OMAS ADS</dt><dd>Advertising agency</dd><dd class="y">2022</dd></div><div><dt>New90s Fashion</dt><dd>Owner &amp; CEO</dd><dd class="y">2021</dd></div><div><dt>Custom Design</dt><dd>Cut, sewn and styled by Favour</dd><dd class="y">Made to order</dd></div><div><dt>Nailed by Oma</dt><dd>Nail studio and beauty shop</dd><dd class="y">Port Harcourt</dd></div><div><dt>Personal Brand</dt><dd>Model and content creator</dd><dd class="y">2022</dd></div></dl></div>
+<dl class="ven"><div><dt>OMAS ADS</dt><dd>Advertising agency</dd><dd class="y">2022</dd></div><div><dt>OMAREL</dt><dd>Owner &amp; CEO</dd><dd class="y">2021</dd></div><div><dt>Custom Design</dt><dd>Cut, sewn and styled by Favour</dd><dd class="y">Made to order</dd></div><div><dt>Nailed by Oma</dt><dd>Nail studio and beauty shop</dd><dd class="y">Port Harcourt</dd></div><div><dt>Personal Brand</dt><dd>Model and content creator</dd><dd class="y">2022</dd></div></dl></div>
 </div></section>
 
 <section id="portfolio" style="background:var(--bg2)"><div class="wrap"><div class="rv"><p class="eyebrow">Portfolio</p><h2>Frames that <em>sell</em></h2></div>
-<div class="tabs" id="tabs"><button class="on" data-f="all">All</button><button data-f="model">Modeling</button><button data-f="editorial">Editorial</button><button data-f="studio">Studio</button><button data-f="design">Design</button><button data-f="nails">Nails</button></div>
-<div class="grid" id="grid"></div></div></section>
+<div class="tabs" id="tabs"><button class="on" data-f="model">Modeling</button><button data-f="editorial">Editorial</button><button data-f="studio">Studio</button><button data-f="design">Tailoring</button><button data-f="nails">Nails</button><button data-f="ads">Ads</button><button data-f="video">Video</button></div>
+<div class="grid" id="grid"></div>
+<div class="vidpanel" id="vidpanel" hidden><div class="vidframe" id="vidframe"><video id="vid" src="images/bts-shoot.mp4" poster="images/bts-shoot-poster.jpg" playsinline loop preload="none" controls controlslist="nodownload"></video><button class="play" id="vidplay" aria-label="Play video"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button></div><div class="vidtxt"><p class="eyebrow">Behind the scenes</p><h3>On set with Favour</h3><p>A quick look at a shoot day, from setting up the shot to the final frame. Want something like this for your brand? Send a brief.</p><a class="btn" href="#contact" data-pick="Advertising &amp; Brand Promotion (OMAS ADS)"><svg class="ic"><use href="#i-meg"/></svg>Book a campaign</a></div></div></div></section>
 
 <section id="services"><div class="wrap"><div class="rv"><p class="eyebrow">Work with me</p><h2>Services &amp; <em>pricing</em></h2><p class="lead">Tap a service to see what's included. Every project is quoted to fit your brief, so message to get a rate.</p></div>
-<div class="svc"><figure><img id="svcpic" src="images/jumpsuit.jpg" width="900" height="1200" alt="Favour in a khaki jumpsuit and sunglasses for a commercial shoot"></figure><div class="acc">
-<details open data-img="jumpsuit" data-alt="Favour in a khaki jumpsuit and sunglasses for a commercial shoot"><summary><svg class="ic"><use href="#i-cam"/></svg>Modeling &amp; photoshoots<span class="n">Quote on request</span></summary><p>Commercial and fashion modeling for lookbooks, ads and social campaigns.</p><ul><li>Commercial &amp; fashion modeling</li><li>Product and lifestyle shoots</li><li>Event appearances</li></ul><a class="btn" href="#contact" data-pick="Modeling & Photoshoot Booking">Request a rate</a></details>
-<details data-img="afro" data-alt="Beauty portrait of Favour with a natural afro"><summary><svg class="ic"><use href="#i-star"/></svg>Brand ambassador &amp; influencer<span class="n">Quote on request</span></summary><p>Long and short-term partnerships with a trusted, engaged audience.</p><ul><li>Brand ambassadorship</li><li>Influencer marketing &amp; product promotion</li><li>Affiliate and promo-code campaigns</li></ul><a class="btn" href="#contact" data-pick="Brand Ambassador & Influencer Partnerships">Request a rate</a></details>
-<details data-img="ad2" data-alt="OMAS ADS promotional flyer"><summary><svg class="ic"><use href="#i-meg"/></svg>Advertising · OMAS ADS<span class="n">Quote on request</span></summary><p>Paid promotion and brand visibility through her own agency.</p><ul><li>Facebook, Instagram &amp; Threads campaigns</li><li>Sponsored promotions &amp; brand visibility</li><li>Music and business promotion</li></ul><a class="btn" href="#contact" data-pick="Advertising & Brand Promotion (OMAS ADS)">Request a rate</a></details>
-<details data-img="gown4" data-alt="Favour in a red gown and veil for an editorial shoot"><summary><svg class="ic"><use href="#i-sc"/></svg>Fashion &amp; creative collaboration<span class="n">Quote on request</span></summary><p>Creative direction, styling and custom garments made to order.</p><ul><li>Creative direction &amp; fashion styling</li><li>Custom dresses and jumpsuits from sketches</li><li>Campaign concept and production</li></ul><a class="btn" href="#contact" data-pick="Fashion & Creative Collaboration">Request a rate</a></details>
-<details data-img="blazer" data-alt="Favour in a camel blazer and yellow tie"><summary><svg class="ic"><use href="#i-hs"/></svg>Business partnerships<span class="n">Let's talk</span></summary><p>Startups and established brands looking for a long-term creative partner.</p><ul><li>Joint campaigns and launches</li><li>Retail and vendor collaborations</li><li>General enquiries</li></ul><a class="btn" href="#contact" data-pick="Business Partnerships & General Enquiries">Start a conversation</a></details>
+<div class="svc"><figure><img id="svcpic" src="images/svcmodel.jpg" alt="Favour in a black lace top and satin skirt for a fashion shoot"></figure><div class="acc">
+<details open data-img="svcmodel" data-alt="Favour in a black lace top and satin skirt for a fashion shoot"><summary><svg class="ic"><use href="#i-cam"/></svg>Modeling &amp; photoshoots<span class="n">Quote on request</span></summary><p>Commercial and fashion modeling for lookbooks, ads and social campaigns.</p><ul><li>Commercial &amp; fashion modeling</li><li>Product and lifestyle shoots</li><li>Event appearances</li></ul><a class="btn" href="#contact" data-pick="Modeling & Photoshoot Booking">Request a rate</a></details>
+<details data-img="svcbrand" data-alt="Favour presenting a hair care product for a brand promotion"><summary><svg class="ic"><use href="#i-star"/></svg>Brand ambassador &amp; influencer<span class="n">Quote on request</span></summary><p>Long and short-term partnerships with a trusted, engaged audience.</p><ul><li>Brand ambassadorship</li><li>Influencer marketing &amp; product promotion</li><li>Affiliate and promo-code campaigns</li></ul><a class="btn" href="#contact" data-pick="Brand Ambassador & Influencer Partnerships">Request a rate</a></details>
+<details data-img="ad1" data-alt="Favour on a pink studio floor checking her phone for brand enquiries"><summary><svg class="ic"><use href="#i-meg"/></svg>Advertising · OMAS ADS<span class="n">Quote on request</span></summary><p>Paid promotion and brand visibility through her own agency.</p><ul><li>Facebook, Instagram &amp; Threads campaigns</li><li>Sponsored promotions &amp; brand visibility</li><li>Music and business promotion</li></ul><a class="btn" href="#contact" data-pick="Advertising & Brand Promotion (OMAS ADS)">Request a rate</a></details>
+<details data-img="svcfashion" data-alt="Favour in a ruffled green floral organza gown"><summary><svg class="ic"><use href="#i-sc"/></svg>Fashion &amp; creative collaboration<span class="n">Quote on request</span></summary><p>Creative direction, styling and custom garments made to order.</p><ul><li>Creative direction &amp; fashion styling</li><li>Custom dresses and jumpsuits from sketches</li><li>Campaign concept and production</li></ul><a class="btn" href="#contact" data-pick="Fashion & Creative Collaboration">Request a rate</a></details>
+<details data-img="svcbiz" data-alt="Favour in a camel blazer and yellow tie standing by a palm"><summary><svg class="ic"><use href="#i-hs"/></svg>Business partnerships<span class="n">Let's talk</span></summary><p>Startups and established brands looking for a long-term creative partner.</p><ul><li>Joint campaigns and launches</li><li>Retail and vendor collaborations</li><li>General enquiries</li></ul><a class="btn" href="#contact" data-pick="Business Partnerships & General Enquiries">Start a conversation</a></details>
 </div></div></div></section>
 
 <section id="ads" style="background:var(--bg2)"><div class="wrap ads">
 <div class="rv"><p class="eyebrow">Founded 2022</p><h2>OMAS <em>ADS</em></h2><p class="lead">Her advertising and brand promotion agency, helping businesses, creators and vendors get seen with paid campaigns that convert.</p>
 <div class="pills"><span>Facebook</span><span>Instagram</span><span>Threads</span><span>Business ads</span><span>Music promotion</span><span>Brand influencing</span></div>
 <div class="code">Mew Mews promo code <b>OMASM20</b></div><br><br><a class="btn" href="#contact" data-pick="Advertising & Brand Promotion (OMAS ADS)"><svg class="ic"><use href="#i-meg"/></svg>Promote with OMAS ADS</a></div>
-<div class="flyers rv"><img src="images/ad4.jpg" alt="OMAS ADS flyer" loading="lazy"><img src="images/ad3.jpg" alt="OMAS ADS flyer" loading="lazy"><img src="images/ad2.jpg" alt="OMAS ADS flyer" loading="lazy"><img src="images/ad1.jpg" alt="OMAS ADS flyer" loading="lazy"></div>
+<div class="flyers rv"><img src="images/ad1.jpg" alt="Favour sitting on a pink studio floor looking at her phone" loading="lazy"><img src="images/ad2.jpg" alt="Favour in a white tee giving two thumbs up on a pink background" loading="lazy"><img src="images/ad3.jpg" alt="Favour on a call with a laptop and notebooks, working on a campaign" loading="lazy"><img src="images/ad4.jpg" alt="Favour lying on a bed smiling on a phone call" loading="lazy"></div>
 </div></section>
 
 <section id="studio"><div class="wrap"><div class="rv"><p class="eyebrow">Design studio</p><h2>From sketchbook to finished dress</h2><p class="lead">Every custom piece starts as a pencil figure in a notebook, then gets cut, sewn and styled by Favour herself.</p></div>
 <div class="trio rv"><img src="images/sketch1.jpg" width="864" height="1200" alt="Fashion sketch of two dress designs" loading="lazy"><img src="images/sketch2.jpg" width="1072" height="1200" alt="Fashion sketch with colour pencils" loading="lazy"><img src="images/sketch3.jpg" width="688" height="1200" alt="Hand drawing a fashion figure" loading="lazy"></div></div></section>
 <section id="nails" style="background:var(--bg2)"><div class="wrap"><div class="rv"><p class="eyebrow">Her beauty venture</p><h2><em>Nailed by Oma</em></h2><p class="lead">Nail art, done by hand. A beauty brand built around detailed, creative nail work, growing from home-based services into a physical shop in Port Harcourt.</p><a class="btn ghost" href="#contact" data-pick="Nail Art &amp; Beauty Booking">Enquire about nail services</a></div>
 <div class="beauty rv"><img src="images/nails2.jpg" width="675" height="1200" alt="Long pink nails on a white fur rug" loading="lazy"><img src="images/nails3.jpg" width="675" height="1200" alt="Pink and white nails" loading="lazy"><img src="images/nails4.jpg" width="675" height="1200" alt="Red floral nail art" loading="lazy"><img src="images/nails5.jpg" width="675" height="1200" alt="Pink nail art with gold detail" loading="lazy"></div>
-<div class="shop rv"><img src="images/shopcard.jpg" width="1050" height="600" alt="Nailed by Oma shop location card" loading="lazy"><div><b style="color:var(--text);font-size:1.05rem">Nailed by Oma</b><br>New Road by Adageorge, inside D.P.O Street by Road F, Port Harcourt, Rivers State.<br><a href="tel:+2349078103516" style="color:var(--rose)">+234 907 810 3516</a></div></div></div></section>
+<div class="shop rv"><img src="images/nailsshop.jpg" width="460" height="576" alt="Favour holding her phone, showing her manicured nails" loading="lazy"><div><b style="color:var(--text);font-size:1.05rem">Nailed by Oma</b><br>New Road by Adageorge, inside D.P.O Street by Road F, Port Harcourt, Rivers State.<br><a href="tel:+2349078103516" style="color:var(--rose)">+234 907 810 3516</a></div></div></div></section>
 
 <section><div class="wrap"><div class="rv"><p class="eyebrow">Collaborations</p><h2>Brands she's <em>worked with</em></h2></div>
 <ul class="brands" style="padding:0"><li><b>Fashion</b></li><li>Mew Mews Official</li><li>@kingx_2026</li><li>@thesaintsol_wears</li><li>@bluedovebrand</li><li>@ivys_crochet_</li><li>@symas_signature</li><li><b>Beauty &amp; wellness</b></li><li>@kachzglamz</li><li>Houseofchique</li><li>@hair_care_vendor_in_ph</li><li><b>Tech &amp; platforms</b></li><li>MELOX</li><li>GHOST CTS-4</li><li>EGX</li><li><b>Studios</b></li><li>@grandeur_cam</li><li>@skymaxphotography</li><li>@night_struck</li><li>@kenmaduekwe</li></ul></div></section>
@@ -280,27 +432,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <details><summary>Can Favour provide creative direction and fashion styling?</summary><p>Yes. Her portfolio includes fashion styling, creative direction and custom garment work. Use the Fashion &amp; Creative Collaboration enquiry type.</p></details>
 <details><summary>Does Nailed by Oma accept nail-service enquiries?</summary><p>Yes. Select Nail Art &amp; Beauty Booking and describe the service you are interested in. The Nailed by Oma section includes its shop details.</p></details>
 <details><summary>Does she accept international collaborations?</summary><p>Send the project details, location, timeline and budget through the enquiry form. Availability and arrangements can then be discussed directly.</p></details>
-<details><summary>How much do her services cost?</summary><p>Rates depend on the service, deliverables, campaign scope and timing. Select your preferred budget currency and range, or choose open to negotiation. A quotation can be discussed after reviewing your brief.</p></details>
+<details><summary>How much do her services cost?</summary><p>Rates depend on the service, deliverables, campaign scope and timing. Pick your currency and range. Naira ranges match the dollar ranges at an estimated ₦1,500 per $1 and start from ₦10,000, or choose open to negotiation. A quotation can be discussed after reviewing your brief.</p></details>
 <details><summary>How do I request a media kit or audience information?</summary><p>Select Brand Ambassador &amp; Influencer Partnerships or Business Partnerships &amp; General Enquiries and request the current media kit and verified audience statistics.</p></details>
 </div></div></section>
 <section class="contact" id="contact"><div class="wrap cgrid">
 <div class="rv"><p class="eyebrow">Let's create</p><h2>Book <em>Favour</em></h2><p class="lead">Tell me about your project and get a reply within 24 hours.</p>
+<a class="wacard" href="https://wa.me/2347052804520?text=Hi%20Favour%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener"><span class="waico"><svg class="ic"><use href="#i-wa"/></svg></span><span class="watxt"><small>Chat on WhatsApp</small><b>+234 705 280 4520</b></span><span class="waarr">→</span></a>
 <div class="socials"><a href="https://instagram.com/_princess_oma" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a><a href="https://www.facebook.com/omaasirichi" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a><a href="https://www.threads.net/@_princess_oma" target="_blank" rel="noopener" aria-label="Threads"><svg class="ic"><use href="#i-th"/></svg></a><a href="https://www.tiktok.com/@_omasirichi_" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ic"><use href="#i-tk"/></svg></a><a href="mailto:modelbookingss@gmail.com" aria-label="Email"><svg class="ic"><use href="#i-ml"/></svg></a></div>
 <div class="line"><svg class="ic"><use href="#i-ml"/></svg>modelbookingss@gmail.com</div><div class="line"><svg class="ic"><use href="#i-ig"/></svg><a href="https://instagram.com/_princess_oma" target="_blank" rel="noopener">Instagram @_princess_oma</a></div><div class="line"><svg class="ic"><use href="#i-th"/></svg><a href="https://www.threads.net/@_princess_oma" target="_blank" rel="noopener">Threads @_princess_oma</a></div><div class="line"><svg class="ic"><use href="#i-pin"/></svg>Port Harcourt, Nigeria</div></div>
 <form id="f" class="rv"><div class="two"><label>Your name<input name="n" required autocomplete="name"></label><label>Email<input type="email" name="e" required autocomplete="email"></label></div>
 <label>What do you need?<select name="s" id="svc"><option>Modeling &amp; Photoshoot Booking</option><option>Brand Ambassador &amp; Influencer Partnerships</option><option>Advertising &amp; Brand Promotion (OMAS ADS)</option><option>Fashion &amp; Creative Collaboration</option><option>Nail Art &amp; Beauty Booking</option><option>Business Partnerships &amp; General Enquiries</option></select></label>
-<div class="two"><label>Budget currency<select name="currency"><option value="USD">USD ($)</option><option value="NGN">NGN (₦)</option></select></label><label>Budget range<select name="b"><option>Not sure yet</option><option>Below 100</option><option>100 – 500</option><option>500 – 1,500</option><option>1,500 – 2,000</option><option>2,000 – 5,000</option><option>Above 5,000</option><option>Open to negotiation</option></select></label></div>
+<div class="two"><label>Budget currency<select name="currency"><option value="USD">USD ($)</option><option value="NGN">NGN (₦)</option></select></label><label>Budget range<select name="b" id="budget"><option>Not sure yet</option><option>Below 100</option><option>100 – 500</option><option>500 – 1,500</option><option>1,500 – 2,000</option><option>2,000 – 5,000</option><option>Above 5,000</option><option>Open to negotiation</option></select></label></div>
 <label>Tell me about your project<textarea name="m" rows="4" required></textarea></label>
-<div class="cta"><button class="btn" type="submit"><svg class="ic"><use href="#i-ml"/></svg>Send enquiry by email</button></div><p class="form-note">Your email application will open with your enquiry prepared for sending.</p></form>
+<div class="cta"><button class="btn" type="submit"><svg class="ic"><use href="#i-ml"/></svg>Send enquiry by email</button><button class="btn wa" type="button" id="wasend"><svg class="ic"><use href="#i-wa"/></svg>Send on WhatsApp</button></div><p class="form-note">Your email app or WhatsApp will open with your enquiry prepared for sending.</p><div class="blink3d" role="img" aria-label="OMASPHERE">OMASPHERE</div></form>
 </div></section></main>
-<footer>   © <span id="y"></span> Favour Omasirichi ·   <a href="https://instagram.com/_princess_oma" target="_blank" rel="noopener">Instagram @_princess_oma</a> ·   <a href="https://www.threads.net/@_princess_oma" target="_blank" rel="noopener">Threads @_princess_oma</a>   <p style="margin:12px 0 0;font-size:.82rem">     Designed &amp; Developed by     <a href="https://www.facebook.com/ydkhailstones" target="_blank" rel="noopener"><strong>Hailstones</strong></a>   </p> </footer>
+<footer><p style="margin:0 0 10px"><a class="fwa" href="https://wa.me/2347052804520" target="_blank" rel="noopener">WhatsApp +234 705 280 4520</a></p>   © <span id="y"></span> OMASPHERE · Owned by Favour Omasirichi ·   <a href="https://instagram.com/_princess_oma" target="_blank" rel="noopener">Instagram @_princess_oma</a> ·   <a href="https://www.threads.net/@_princess_oma" target="_blank" rel="noopener">Threads @_princess_oma</a>   <p style="margin:12px 0 0;font-size:.82rem">     Designed &amp; Developed by     <a href="https://www.facebook.com/ydkhailstones" target="_blank" rel="noopener"><strong>Hailstones</strong></a>   </p> </footer>
+
+<a class="fab" href="https://wa.me/2347052804520" target="_blank" rel="noopener" aria-label="Chat on WhatsApp +234 705 280 4520"><svg class="ic"><use href="#i-wa"/></svg><span>Chat on WhatsApp</span></a>
 
 <div id="lb"><button id="x" style="top:20px;right:20px" aria-label="Close">✕</button><button id="pv" style="left:14px">‹</button><img alt=""><button id="nx" style="right:14px">›</button></div>
 
 <script>
 const EMAIL="modelbookingss@gmail.com";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const P=["hero", "gown1", "bw1", "jumpsuit", "nails2", "sketch1", "gown4", "boots", "bw6", "about", "afro", "gown2", "street", "nails4", "bw2", "redmini", "crouch", "gown3", "glasses", "bw3", "sketch2", "blazer", "gown5", "nails3", "bw4", "sketch3", "nails5", "bw5"].map(n=>[n,{"hero": "model", "jumpsuit": "model", "boots": "model", "street": "model", "crouch": "model", "blazer": "model", "glasses": "model", "afro": "model", "gown1": "editorial", "gown2": "editorial", "gown3": "editorial", "gown4": "editorial", "gown5": "editorial", "bw1": "studio", "bw2": "studio", "bw3": "studio", "bw4": "studio", "bw5": "studio", "bw6": "studio", "sketch1": "design", "sketch2": "design", "sketch3": "design", "about": "design", "redmini": "design", "nails2": "nails", "nails3": "nails", "nails4": "nails", "nails5": "nails"}[n]]),S={"hero": [900, 1200], "gown1": [900, 1200], "bw1": [720, 858], "jumpsuit": [900, 1200], "nails2": [675, 1200], "sketch1": [864, 1200], "gown4": [900, 1200], "boots": [900, 1200], "bw6": [715, 852], "about": [699, 1200], "afro": [1200, 1200], "gown2": [900, 1200], "street": [900, 1200], "nails4": [675, 1200], "bw2": [720, 858], "redmini": [900, 1200], "crouch": [900, 1200], "gown3": [900, 1200], "glasses": [1199, 1200], "bw3": [720, 858], "sketch2": [1072, 1200], "blazer": [900, 1200], "gown5": [900, 1200], "nails3": [675, 1200], "bw4": [720, 858], "sketch3": [688, 1200], "nails5": [675, 1200], "bw5": [720, 858]},C={model:"Modeling",editorial:"Red gown editorial",studio:"Studio black &amp; white",design:"Design &amp; styling",nails:"Nail art"};
+const P=["jumpsuit", "gown1", "bw1", "nails2", "sketch1", "redbow", "squat", "boots", "bw6", "about", "afro", "gown2", "street", "nails4", "bw2", "redmini", "crouch", "edred", "bw3", "sketch2", "blazer", "edglasses", "nails3", "bw4", "sketch3", "nails5", "bw5", "bowhead", "blackset", "redbus", "orangeset", "studioflower", "butterfly", "edbutterfly", "edgold", "redshoes", "hoodie", "artist", "lollipop", "gate", "kanadian", "redfan", "tss", "mirror", "sofa", "bts", "sunhat", "ad5", "ad6", "ad7", "ad1", "ad2", "ad3", "ad4", "svcbrand", "nailsad"].map(n=>[n,{"jumpsuit": "model", "boots": "model", "street": "model", "crouch": "model", "blazer": "model", "afro": "model", "squat": "model", "blackset": "model", "orangeset": "model", "hoodie": "model", "gate": "model", "kanadian": "model", "tss": "model", "gown1": "editorial", "gown2": "editorial", "edred": "editorial", "edbutterfly": "editorial", "edgold": "editorial", "studioflower": "studio", "edglasses": "editorial", "redbow": "editorial", "bowhead": "editorial", "redbus": "editorial", "redshoes": "editorial", "lollipop": "editorial", "redfan": "editorial", "bw1": "studio", "bw2": "studio", "bw3": "studio", "bw4": "studio", "bw5": "studio", "bw6": "studio", "butterfly": "studio", "sketch1": "design", "sketch2": "design", "sketch3": "design", "about": "design", "redmini": "design", "artist": "design", "nails2": "nails", "nails3": "nails", "nails4": "nails", "nails5": "nails", "mirror": "editorial", "sofa": "editorial", "bts": "studio", "sunhat": "model", "ad5": "ads", "ad6": "ads", "ad7": "ads", "ad1": "ads", "ad2": "ads", "ad3": "ads", "ad4": "ads", "svcbrand": "ads", "nailsad": "ads"}[n]]),S={"jumpsuit": [900, 1200], "gown1": [900, 1200], "bw1": [720, 858], "nails2": [675, 1200], "sketch1": [864, 1200], "redbow": [718, 957], "squat": [718, 957], "boots": [900, 1200], "bw6": [715, 852], "about": [906, 1215], "afro": [1200, 1200], "gown2": [900, 1200], "street": [900, 1200], "nails4": [675, 1200], "bw2": [720, 858], "redmini": [900, 1200], "crouch": [900, 1200], "edred": [715, 880], "bw3": [720, 858], "sketch2": [1072, 1200], "blazer": [900, 1200], "edglasses": [715, 858], "nails3": [675, 1200], "bw4": [720, 858], "sketch3": [688, 1200], "nails5": [675, 1200], "bw5": [720, 858], "bowhead": [718, 957], "blackset": [718, 957], "redbus": [718, 897], "orangeset": [718, 537], "butterfly": [684, 865], "edbutterfly": [1000, 1250], "edgold": [1000, 1333], "studioflower": [715, 870], "redshoes": [718, 897], "hoodie": [718, 957], "artist": [718, 573], "lollipop": [718, 897], "gate": [718, 957], "kanadian": [718, 957], "redfan": [718, 957], "tss": [718, 957], "mirror": [718, 957], "sofa": [718, 987], "bts": [718, 1205], "sunhat": [718, 957], "ad5": [720, 576], "ad6": [720, 576], "ad7": [720, 900], "ad1": [718, 897], "ad2": [718, 573], "ad3": [718, 897], "ad4": [718, 897], "svcbrand": [1600, 1598], "nailsad": [718, 957]},C={model:"Modeling",editorial:"Editorial",studio:"Studio black &amp; white",design:"Tailoring &amp; design",nails:"Nail art",ads:"Ads · OMAS ADS"};
 $("#grid").innerHTML=P.map(([n,c])=>`<figure data-c="${c}"><img src="images/${n}.jpg" width="${S[n][0]}" height="${S[n][1]}" alt="${C[c]}" loading="lazy"><figcaption>${C[c]}</figcaption></figure>`).join("");
 let cur=[],ix=0;const lb=$("#lb"),li=lb.querySelector("img");
 function open(i){ix=(i+cur.length)%cur.length;li.src=cur[ix].querySelector("img").src;lb.classList.add("on")}
@@ -308,14 +463,31 @@ $("#grid").onclick=e=>{const f=e.target.closest("figure");if(f){cur=$$("#grid fi
 $$(".flyers img").forEach(im=>im.onclick=()=>{cur=$$(".flyers img").map(i=>({querySelector:()=>i}));open(cur.findIndex(c=>c.querySelector()===im))});
 $("#x").onclick=()=>lb.classList.remove("on");$("#pv").onclick=()=>open(ix-1);$("#nx").onclick=()=>open(ix+1);lb.onclick=e=>{if(e.target===lb)lb.classList.remove("on")};
 addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")open(ix-1);if(e.key==="ArrowRight")open(ix+1)});
-$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs button").forEach(x=>x.classList.toggle("on",x===b));$$("#grid figure").forEach(f=>f.classList.toggle("hide",b.dataset.f!=="all"&&f.dataset.c!==b.dataset.f))};
+$("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs button").forEach(x=>x.classList.toggle("on",x===b));$$("#grid figure").forEach(f=>f.classList.toggle("hide",b.dataset.f!=="all"&&f.dataset.c!==b.dataset.f));const v=b.dataset.f==="video";$("#grid").hidden=v;$("#vidpanel").hidden=!v;if(!v){const m=$("#vid");m.pause()}};
+$("#tabs button.on").click();
 const root=document.documentElement;try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
 $("#theme").onclick=()=>{const t=root.dataset.theme==="dark"?"light":"dark";root.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}};
-$("#menu").onclick=()=>$("#links").classList.toggle("open");$$("#links a").forEach(a=>a.onclick=()=>$("#links").classList.remove("open"));
+const setMenu=o=>{$("#links").classList.toggle("open",o);document.body.classList.toggle("menu-open",o);$("#menu").setAttribute("aria-expanded",o);$("#menu use").setAttribute("href",o?"#i-x":"#i-mu")};
+$("#menu").onclick=e=>{e.stopPropagation();setMenu(!$("#links").classList.contains("open"))};
+$$("#links a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+$("#scrim").onclick=()=>setMenu(false);
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+addEventListener("scroll",()=>{if($("#links").classList.contains("open"))setMenu(false)},{passive:true});
+addEventListener("resize",()=>{if(innerWidth>900)setMenu(false)});
+document.addEventListener("click",e=>{if(!e.target.closest("#links,#menu"))setMenu(false)});
+const vf=$("#vidframe"),vv=$("#vid");$("#vidplay").onclick=()=>{vv.play().catch(()=>{})};vv.addEventListener("play",()=>vf.classList.add("playing"));vv.addEventListener("pause",()=>{if(!vv.ended)vf.classList.remove("playing")});
 $$("[data-pick]").forEach(a=>a.addEventListener("click",()=>{$("#svc").value=a.dataset.pick}));
-const sp=$("#svcpic");$$(".acc details").forEach(d=>d.addEventListener("toggle",()=>{if(!d.open)return;$$(".acc details").forEach(o=>{if(o!==d)o.open=false});sp.src="images/"+d.dataset.img+".jpg";sp.alt=d.dataset.alt;sp.classList.toggle("ad",d.dataset.img.startsWith("ad"))}));
+const USD_OPTS=["Not sure yet", "Below 100", "100 – 500", "500 – 1,500", "1,500 – 2,000", "2,000 – 5,000", "Above 5,000", "Open to negotiation"];
+const NGN_OPTS=["Not sure yet", "₦10,000 – ₦150,000", "₦150,000 – ₦750,000", "₦750,000 – ₦2,250,000", "₦2,250,000 – ₦3,000,000", "₦3,000,000 – ₦7,500,000", "Above ₦7,500,000", "Open to negotiation"];
+function fillBudget(){const o=$("select[name=currency]").value==="NGN"?NGN_OPTS:USD_OPTS;$("#budget").innerHTML=o.map(t=>`<option>${t}</option>`).join("")}
+$("select[name=currency]").addEventListener("change",fillBudget);
+const sp=$("#svcpic");
+$$(".acc details").forEach(d=>{const sm=d.querySelector("summary"),im=document.createElement("img");im.className="svc-in";im.loading="lazy";im.alt=d.dataset.alt;im.src=`images/${d.dataset.img}.jpg`;sm.after(im);
+d.addEventListener("toggle",()=>{if(!d.open)return;$$(".acc details").forEach(o=>{if(o!==d)o.open=false});sp.src="images/"+d.dataset.img+".jpg";sp.alt=d.dataset.alt;sp.classList.toggle("ad",d.dataset.img.startsWith("ad"));try{sp.animate([{opacity:.15},{opacity:1}],{duration:380})}catch(e){}});
+sm.addEventListener("click",()=>setTimeout(()=>{if(d.open&&matchMedia("(max-width:900px)").matches)scrollTo({top:d.getBoundingClientRect().top+scrollY-84,behavior:"smooth"})},200))});
 $("#y").textContent=new Date().getFullYear();
-function msg(){const d=new FormData($("#f"));return `Hi Favour! I'm ${d.get("n")}.\nService: ${d.get("s")}\nBudget: ${d.get("b")} ${d.get("currency")}\n\n${d.get("m")}\n\nMy email: ${d.get("e")}`}
+function msg(){const d=new FormData($("#f"));return `Hi Favour! I'm ${d.get("n")}.\nService: ${d.get("s")}\nBudget: ${d.get("b")}${d.get("currency")==="NGN"?"":" USD"}\n\n${d.get("m")}\n\nMy email: ${d.get("e")}`}
+$("#wasend").onclick=()=>{const f=$("#f");if(!f.reportValidity())return;window.open("https://wa.me/2347052804520?text="+encodeURIComponent(msg()),"_blank","noopener")};
 $("#f").onsubmit=e=>{e.preventDefault();location.href=`mailto:${EMAIL}?subject=${encodeURIComponent($("#svc").value)}&body=${encodeURIComponent(msg())}`};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});$$(".rv").forEach(el=>io.observe(el));
 </script>
